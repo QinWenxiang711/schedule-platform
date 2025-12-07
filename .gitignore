@@ -1,0 +1,23 @@
+# Frontend
+frontend/dist/
+frontend/node_modules/
+frontend/.env.local
+
+# Backend
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.vscode/
+
+# IDE
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.*.local
